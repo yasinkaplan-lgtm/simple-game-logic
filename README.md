@@ -1,2 +1,4 @@
-# simple-game-logic
-A simple project to practice basic game logic and state management.
+## Simple Game Logic
+
+This project demonstrates basic game logic concepts such as scoring
+and level progression.
